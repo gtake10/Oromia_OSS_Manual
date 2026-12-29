@@ -49,3 +49,6 @@ The manual data refers to screenshots by filename. Copy the corresponding origin
 
 ## Notes
 The original `ossModules.json` service content is preserved. Back Office pages are derived from staff-facing steps present in that source data; the current data contains only the documented back-office workflow steps. Add further staff workflows to the JSON to expand this section.
+=======
+# Oromia_OSS_Manual
+Both front and back office user manual documentation.
