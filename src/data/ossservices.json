@@ -1,0 +1,2374 @@
+[
+  {
+    "id": "",
+    "number": "",
+    "title": "User",
+    "code": "",
+    "department": " ",
+    "description": "Covers citizen account registration (sign up with optional Fayda Digital ID), verification, and secure sign-in (login) to access Oromia One-Stop Services.",
+    "submodules": [
+      {
+        "title": "Sign Up (Citizen Registration)",
+        "captureStatus": "",
+        "serviceCode": "",
+        "processingTime": "Instant Account Activation",
+        "feeType": "Free",
+        "overview": "Guides new users through creating a unified Oromia OSS citizen account using personal details, administrative address, credentials, and phone/email verification (with optional Fayda National Digital ID autofill).",
+        "eligibility": [
+          "Any citizen or resident seeking access to Oromia OSS digital services",
+          "Valid email address or mobile phone number for verification"
+        ],
+        "documents": [
+          "National Digital ID / Fayda Number (optional, for instant autofill)",
+          "Active Mobile Phone Number or Email Address for OTP verification"
+        ],
+        "visualWalkthrough": [
+          {
+            "step": "Citizen Registration",
+            "file": "2.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Register with Fayda (National Digital ID)"
+              },
+              {
+                "num": "2",
+                "action": "Enter Personal Details (First Name*, Middle Name, Last Name*, Gender*, Date of Birth*, Email Address*, National ID (Fayda Digital ID))"
+              },
+              {
+                "num": "3",
+                "action": "Select Administrative Address (Zone / City Admin*, Woreda / District*, Continue to Account Credentials)"
+              },
+              {
+                "num": "4",
+                "action": "Enter Phone & Password Credentials (Username, Mobile Phone Number*, Password*, Confirm Password*)"
+              },
+              {
+                "num": "5",
+                "action": "Step 2 of 3 Account Credentials / Verification (Verify with Phone or  with Email and complete the account creation )"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Login (Sign In)",
+        "captureStatus": "",
+        "serviceCode": "USR-02",
+        "processingTime": "Instant",
+        "feeType": "Free",
+        "overview": "Walks registered users through securely signing into the Oromia OSS portal using their email address or phone number and password to manage applications, track requests, and access government services.",
+        "eligibility": [
+          "Registered Oromia OSS citizen or authorized user account"
+        ],
+        "documents": [
+          "Registered Email Address or Mobile Phone Number",
+          "Account Password (or access to Forgot password? recovery)"
+        ],
+        "visualWalkthrough": [
+          {
+            "step": "Sign In",
+            "file": "1.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Enter your Email Address or Phone Number"
+              },
+              {
+                "num": "2",
+                "action": "Enter your Password"
+              },
+              {
+                "num": "3",
+                "action": "If you are not registred, click [Register as a Citizen] to register"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-municipality",
+    "number": "01",
+    "title": "Municipality Services",
+    "code": "MUN",
+    "department": "Oromia Regional & Municipal Administration",
+    "description": "Covers residential land associations, government & private housing agreements/repairs/transfers, slaughtering licenses, development infrastructure support, and reclaimed/trust housing workflows.",
+    "submodules": [
+      {
+        "title": "Legal Provisions for Granting of Residential Land Associations Service",
+        "captureStatus": "",
+        "serviceCode": "MUN-01",
+        "processingTime": " Working Days",
+        "feeType": "Standard Municipal Land & Registration Fee",
+        "overview": "Guides applicants and municipal officers through verifying legal eligibility, group membership rosters, and granting official residential land association recognition within Oromia municipalities.",
+        "eligibility": [
+          "Registered group of eligible resident applicants meeting municipal housing association criteria",
+          "Valid national/kebele identification for all listed members",
+          "Compliance with municipal urban master plan and residential zoning rules"
+        ],
+        "documents": [
+          "Signed Association Establishment Application & Member Roster",
+          "Valid Identification Copies for Association Members",
+          "Municipal Zoning & Land Availability Clearance Form",
+          "Draft Association Bylaws / Internal Governance Rules"
+        ],
+        "visualWalkthrough": [
+          {
+            "step": " Dashboard",
+            "file": "3.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Select [Services] to get a list of services"
+              },
+              {
+                "num": "1.1",
+                "action": "CLick Browse services"
+              }
+            ]
+          },
+          {
+            "step": " Municipality Services Catalog",
+            "file": "4.png",
+            "callouts": [
+              {
+                "num": "2",
+                "action": "Select Municipality Services you want to apply"
+              }
+            ]
+          },
+
+          {
+            "step": " Legal Provisions for Granting of Residential Land Associations Service",
+            "file": "3.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Goto sidebar and select Services"
+              },
+              {
+                "num": "2",
+                "action": "Search  Legal Provisions for Granting of Residential Land Associations Service  "
+              },
+              {
+                "num": "3",
+                "action": "Select and click to open"
+              }
+            ]
+          },
+          
+         
+          {
+            "step": " Service Details & Required Documents",
+            "file": "5.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Legal Provisions for Granting of Residential Land Associations Service"
+              },
+              {
+                "num": "2",
+                "action": "select Mesob Center (Adama Branch center)"
+              },
+              {
+                "num": "3",
+                "action": "Click Apply"
+              }
+            ]
+          },
+          {
+            "step": " Application Setup",
+            "file": "6.png",
+            "callouts": [
+              {
+                "num": "4",
+                "action": "select Myself (Individual) or Organization based on applicant type"
+              },
+              {
+                "num": "5",
+                "action": "click Continue"
+              }
+            ]
+          },
+          {
+            "step": " Application Form & Document Uploads",
+            "file": "7.png",
+            "callouts": [
+              {
+                "num": "6",
+                "action": " Fill all required information e.g Association Name, proposed site location ..."
+              },
+              {
+                "num": "6.1",
+                "action": "Attach all required documents "
+              },
+              {
+                "num": "7",
+                "action": "click Continue"
+              }
+            ]
+          },
+          {
+            "step": "Review, Submit & Confirmation",
+            "file": "8.png",
+            "callouts": [
+              {
+                "num": "8",
+                "action": "Review your application"
+              },
+              {
+                "num": "9",
+                "action": " After complete the application, TRACKING ID (OSS-2026-805329)"
+              }
+            ]
+          },
+          {
+            "step": "Track Application Status",
+            "file": "9.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Track a request"
+              },
+              {
+                "num": "2",
+                "action": "Tracking ID input (OSS-2026-805329)"
+              },
+              {
+                "num": "3",
+                "action": "Track Status"
+              }
+            ]
+          },
+          {
+            "step": "Backoffice Cases Queue",
+            "file": "10.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Goto [Case] on sidebar or Search input (Tracking number, applicant, or service)"
+              },
+              {
+                "num": "2",
+                "action": "click Open request"
+              }
+            ]
+          },
+          {
+            "step": " Claim Task & Document Verification (Backoffice)",
+            "file": "11.png",
+            "callouts": [
+              {
+                "num": "3",
+                "action": "Click [Claim Task] button"
+              },
+              {
+                "num": "4",
+                "action": "Enter VALIDATION REMARKS"
+              },
+              {
+                "num": "5",
+                "action": "Verify & Forward or Reject Application based on the decision"
+              }
+            ]
+          },
+          {
+            "step": "Approve Application (Backoffice)",
+            "file": "12.png",
+            "callouts": [
+              {
+                "num": "6",
+                "action": "Select (Approve) for approval"
+              },
+              {
+                "num": "7",
+                "action": "Enter DECISION REASON"
+              },
+              {
+                "num": "8",
+                "action": "click Complete Task & Proceed"
+              }
+            ]
+          },
+          {
+            "step": " Citizen Payments List",
+            "file": "13.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Payments"
+              },
+              {
+                "num": "2",
+                "action": "View application"
+              },
+              {
+                "num": "3",
+                "action": "Pay now"
+              }
+            ]
+          },
+          {
+            "step": "Case Payment View",
+            "file": "14.png",
+            "callouts": [
+              {
+                "num": "2.1",
+                "action": "In review"
+              },
+              {
+                "num": "2.2",
+                "action": "Timeline"
+              },
+              {
+                "num": "3",
+                "action": "Pay now"
+              },
+              {
+                "num": "3.1",
+                "action": "Pay now"
+              }
+            ]
+          },
+          {
+            "step": " Checkout, Payment Methods & Payment Successful",
+            "file": "15.png",
+            "callouts": [
+              {
+                "num": "4",
+                "action": "Phone Number"
+              },
+              {
+                "num": "5",
+                "action": "Choose a payment method"
+              },
+              {
+                "num": "6",
+                "action": "Pay Now  ETB 1.00"
+              },
+              {
+                "num": "7",
+                "action": "enter your PIN of you selected payment method on your phone"
+              },
+              {
+                "num": "8",
+                "action": "Payment Successful!"
+              }
+            ]
+          },
+          {
+            "step": "Backoffice Signature Queue & Claim Task",
+            "file": "16.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "This stage is after the applicant complete payment, the offcier confirm their signature (Signature)"
+              },
+              {
+                "num": "2",
+                "action": "Open request"
+              },
+              {
+                "num": "3",
+                "action": "accept Claim Task"
+              }
+            ]
+          },
+          {
+            "step": " Officer E-Signature: Signing PIN & Authenticator Code",
+            "file": "17.png",
+            "callouts": [
+              {
+                "num": "4",
+                "action": "Enter Officer signing PIN *"
+              },
+              {
+                "num": "5",
+                "action": "click Continue to Second Factor"
+              },
+              {
+                "num": "6",
+                "action": "use google or microsoft Authenticator app to get the  Code (6 digits) *"
+              },
+              {
+                "num": "7",
+                "action": "Verify & Sign Document"
+              }
+            ]
+          },
+          {
+            "step": "Signed & Sealed Confirmation (Backoffice)",
+            "file": "18.png",
+            "callouts": [
+              {
+                "num": "8",
+                "action": "Complete Task & Proceed"
+              }
+            ]
+          },
+          {
+            "step": " Citizen Licenses & Certificates List",
+            "file": "19.png",
+            "callouts": [
+              {
+                "num": "1",
+                "action": "Licenses & certificates"
+              },
+              {
+                "num": "2",
+                "action": "Preview"
+              }
+            ]
+          },
+          {
+            "step": " Certificate Preview (Waraqaa Ragaa Qaamaa Seerummaa)",
+            "file": "20.png",
+            "callouts": []
+          }
+        ]
+      },
+      {
+        "title": "Legal Provisions for Cancellation of Residential Land Associations Service",
+        "captureStatus": " ",
+        "serviceCode": "MUN-02",
+        "processingTime": "5â€“7 Working Days",
+        "feeType": "Administrative Processing Fee (If Applicable)",
+        "overview": "Documents the procedure for reviewing dissolution requests, regulatory violations, or member petitions to legally cancel a residential land association and settle associated records.",
+        "eligibility": [
+          "Authorized association representative, majority resolution, or municipal regulatory enforcement order",
+          "Clearance of outstanding municipal obligations or documented settlement plan"
+        ],
+        "documents": [
+          "Formal Cancellation Request or Municipal Notice Record",
+          "General Assembly Resolution / Minutes (where voluntary)",
+          "Financial & Asset Settlement Statement",
+          "Original Association Grant Certificate (if available)"
+        ],
+
+"visualWalkthrough": [
+  {
+    "step": " Select service to apply  ",
+    "file": "cancellation-1.png",
+    "callouts": [
+      {"num": "1", "action": "Search legal Provisions for Cancellation of Residential Land Associations Service"},
+      {"num": "1.1", "action": "Click the searched services"}
+    ]
+  },
+  {
+    "step": " Apply for cancellation of Residential Land Associations   ",
+    "file": "cancellation-2.png",
+    "callouts": [
+      {"num": "2", "action": "Select Municipality Services you want to apply"}
+    ]
+  },
+  {
+    "step": " Legal Provisions for Granting of Residential Land Associations Service",
+    "file": "cancellation application-3.png",
+    "callouts": [
+      {"num": "1", "action": "Goto sidebar and select Services"},
+      {"num": "2", "action": "Search  Legal Provisions for Granting of Residential Land Associations Service  "},
+      {"num": "3", "action": "Select and click to open"}
+    ]
+  },
+  {
+    "step": " Service Details & Required Documents",
+    "file": "cancellation app-4.png",
+    "callouts": [
+      {"num": "1", "action": "Legal Provisions for Granting of Residential Land Associations Service"},
+      {"num": "2", "action": "select Mesob Center (Adama Branch center)"},
+      {"num": "3", "action": "Click Apply"}
+    ]
+  },
+  {
+    "step": " Application Setup",
+    "file": "cancellation app-5.png",
+    "callouts": [
+      {"num": "4", "action": "select Myself (Individual) or Organization based on applicant type"},
+      {"num": "5", "action": "click Continue"}
+    ]
+  },
+  {
+    "step": " Application Form & Document Uploads",
+    "file": "cancellation-6.png",
+    "callouts": [
+      {"num": "6", "action": " Fill all required information e.g Association Name, proposed site location ..."},
+      {"num": "6.1", "action": "Attach all required documents "},
+      {"num": "7", "action": "click Continue"}
+    ]
+  },
+  {
+    "step": "Review, Submit & Confirmation",
+    "file": "cancellation app-6.png",
+    "callouts": [
+      {"num": "8", "action": "Review your application"},
+      {"num": "9", "action": " After complete the application, TRACKING ID (OSS-2026-805329)"}
+    ]
+  },
+  {
+    "step": "Track Application Status",
+    "file": "cancellation app-7.png",
+    "callouts": [
+      {"num": "1", "action": "Track a request"},
+      {"num": "2", "action": "Tracking ID input (OSS-2026-805329)"},
+      {"num": "3", "action": "Track Status"}
+    ]
+  },
+  {
+    "step": "Backoffice Cases Queue",
+    "file": "cancellation-8.png",
+    "callouts": [
+      {"num": "1", "action": "Goto [Case] on sidebar or Search input (Tracking number, applicant, or service)"},
+      {"num": "2", "action": "click Open request"}
+    ]
+  },
+  {
+    "step": " Claim Task & Document Verification (Backoffice)",
+    "file": "cancellation app-9.png",
+    "callouts": [
+      {"num": "3", "action": "Click [Claim Task] button"},
+      {"num": "4", "action": "Enter VALIDATION REMARKS"},
+      {"num": "5", "action": "Verify & Forward or Reject Application based on the decision"}
+    ]
+  },
+  {
+    "step": "Approve Application (Backoffice)",
+    "file": "cancellation-10.png",
+    "callouts": [
+      {"num": "6", "action": "Select (Approve) for approval"},
+      {"num": "7", "action": "Enter DECISION REASON"},
+      {"num": "8", "action": "click Complete Task & Proceed"}
+    ]
+  },
+  {
+    "step": " Citizen Payments List",
+    "file": "cancellation-11.png",
+    "callouts": [
+      {"num": "1", "action": "Payments"},
+      {"num": "2", "action": "View application"},
+      {"num": "3", "action": "Pay now"}
+    ]
+  },
+  {
+    "step": "Case Payment View",
+    "file": "cancellation app-12.png",
+    "callouts": [
+      {"num": "2.1", "action": "In review"},
+      {"num": "2.2", "action": "Timeline"},
+      {"num": "3", "action": "Pay now"},
+      {"num": "3.1", "action": "Pay now"}
+    ]
+  },
+  {
+    "step": " Checkout, Payment Methods & Payment Successful",
+    "file": "cancellation-13.png",
+    "callouts": [
+      {"num": "4", "action": "Phone Number"},
+      {"num": "5", "action": "Choose a payment method"},
+      {"num": "6", "action": "Pay Now  ETB 1.00"},
+      {"num": "7", "action": "enter your PIN of you selected payment method on your phone"},
+      {"num": "8", "action": "Payment Successful!"}
+    ]
+  },
+  {
+    "step": "Backoffice Signature Queue & Claim Task",
+    "file": "cancellation-14.png",
+    "callouts": [
+      {"num": "1", "action": "This stage is after the applicant complete payment, the offcier confirm their signature (Signature)"},
+      {"num": "2", "action": "Open request"},
+      {"num": "3", "action": "accept Claim Task"}
+    ]
+  },
+  {
+    "step": " Officer E-Signature: Signing PIN & Authenticator Code",
+    "file": "cancellation - 15.png",
+    "callouts": [
+      {"num": "4", "action": "Enter Officer signing PIN *"},
+      {"num": "5", "action": "click Continue to Second Factor"},
+      {"num": "6", "action": "use google or microsoft Authenticator app to get the  Code (6 digits) *"},
+      {"num": "7", "action": "Verify & Sign Document"}
+    ]
+  },
+  {
+    "step": "Signed & Sealed Confirmation (Backoffice)",
+    "file": "cancelation -16.png",
+    "callouts": [
+      {"num": "8", "action": "Complete Task & Proceed"}
+    ]
+  },
+  {
+    "step": " Citizen Licenses & Certificates List",
+    "file": "cancellation license-31.png",
+    "callouts": [
+      {"num": "1", "action": "Licenses & certificates"},
+      {"num": "2", "action": "Preview"}
+    ]
+  },
+  {
+    "step": " Certificate Preview (Waraqaa Ragaa Qaamaa Seerummaa)",
+    "file": "cancellation license-31.png",
+    "callouts": []
+  }
+]
+
+      },
+      {
+        "title": "Rental Agreement for Government Housing Service",
+        "captureStatus": "Screenshot Started",
+        "serviceCode": "MUN-03",
+        "processingTime": " Working Days",
+        "feeType": "Monthly Rental Tariff & Security Deposit",
+        "overview": "Covers initiating a new lease contract for government-owned residential or commercial housing units through the Oromia OSS portal, including unit inspection and contract execution.",
+        "eligibility": [
+          "Eligible resident or public/institutional tenant approved for government housing allocation",
+          "Valid government-issued ID and tax/TIN reference where required"
+        ],
+        "documents": [
+          "Completed Housing Rental Application Form",
+          "Valid Identification & Residency Proof",
+          "Housing Allocation Approval / Eligibility Verification",
+          "Property Condition & Inventory Handover Checklist"
+        ]
+      },
+      {
+        "title": "Rental Renewal Agreement for Government Housing Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-04",
+        "processingTime": " Working Days",
+        "feeType": "Renewal Processing & Updated Rental Tariff",
+        "overview": "Provides step-by-step guidance for renewing an expiring government housing lease agreement after verifying rent payment standing and property inspection.",
+        "eligibility": [
+          "Existing government housing tenant in good standing with no unresolved lease breaches",
+          "Up-to-date rent payment history"
+        ],
+        "documents": [
+          "Existing Government Housing Rental Agreement Reference",
+          "Latest Rent Payment Receipts / Statement",
+          "Periodic Property Inspection Clearance"
+        ]
+      },
+      {
+        "title": "Rental Cancellation Agreement for Government Housing Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-05",
+        "processingTime": " Working Days",
+        "feeType": "Final Settlement / Utility Clearance",
+        "overview": "Explains how tenants or municipal housing offices terminate a government housing lease, complete final utility and rent reconciliation, and hand back keys.",
+        "eligibility": [
+          "Active government housing leaseholder or authorized municipal housing officer"
+        ],
+        "documents": [
+          "Lease Termination / Cancellation Request",
+          "Final Rent & Utility Billing Clearance",
+          "Key & Property Return Inspection Report"
+        ]
+      },
+      {
+        "title": "Issuance of Repair Permits for Government Houses Service",
+        "captureStatus": "Screenshot Started",
+        "serviceCode": "MUN-06",
+        "processingTime": " Working Days",
+        "feeType": "Permit Inspection Fee",
+        "overview": "Details submitting repair scope drawings/descriptions, securing municipal engineering/housing verification, and obtaining approval to repair a government house.",
+        "eligibility": [
+          "Authorized occupant or housing custodian requesting structural, plumbing, electrical, or general repairs"
+        ],
+        "documents": [
+          "Repair Permit Application & Scope of Work",
+          "Current Lease / Occupancy Authorization",
+          "Technical Sketch or Bill of Quantities (for structural/major repairs)"
+        ]
+      },
+      {
+        "title": "Renewal of Repair Permits for Government Houses Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-07",
+        "processingTime": " Working Days",
+        "feeType": "Permit Extension / Renewal Fee",
+        "overview": "Covers extending the validity period of an active government house repair permit when work requires additional time due to weather, material supply, or site conditions.",
+        "eligibility": [
+          "Holder of an existing or recently expired government house repair permit with ongoing work"
+        ],
+        "documents": [
+          "Previous Repair Permit Reference Number",
+          "Progress Status Summary & Reason for Extension",
+          "Site Inspection Confirmation"
+        ]
+      },
+      {
+        "title": "Cancellation of Repair Permits for Government Houses Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-08",
+        "processingTime": "Working Days",
+        "feeType": "Administrative Cancellation Record",
+        "overview": "Outlines revoking or cancelling a government house repair permit upon applicant request, project abandonment, or non-compliance with municipal safety standards.",
+        "eligibility": [
+          "Permit holder requesting cancellation or municipal compliance officer enforcing revocation"
+        ],
+        "documents": [
+          "Cancellation Request or Compliance Inspection Report",
+          "Original Permit Reference & Site Status Note"
+        ]
+      },
+      {
+        "title": "Replacement of Government House Designated for Development Purposes Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-09",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "As Determined by Municipal Re-housing & Compensation Rules",
+        "overview": "Walks through processing replacement housing or compensation arrangements when an occupied government house falls within an approved public development zone.",
+        "eligibility": [
+          "Occupant/tenant of a government house officially designated for public development or redevelopment"
+        ],
+        "documents": [
+          "Official Development / Redevelopment Designation Notice",
+          "Current Housing Occupancy & Payment Record",
+          "Valuation / Replacement Allocation Assessment"
+        ]
+      },
+      {
+        "title": "Execution of Rent Payments for Government Houses Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-10",
+        "processingTime": "Instant to 1 Working Day",
+        "feeType": "Scheduled Government Housing Rent",
+        "overview": "Demonstrates how tenants locate active government house rental invoices, select payment channels, and obtain official OSS payment receipts.",
+        "eligibility": [
+          "Registered tenant with an active government house lease and billing invoice"
+        ],
+        "documents": [
+          "Active Lease / Case Reference ID",
+          "Billing Period Statement",
+          "Payment Confirmation / Receipt Record"
+        ]
+      },
+      {
+        "title": "Execution of Rent Payments for Private Houses Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-11",
+        "processingTime": "Instant to 1 Working Day",
+        "feeType": "Contracted Rent & Applicable Municipal/Tax Charges",
+        "overview": "Covers recording and executing rent payments and statutory obligations tied to registered private house rental agreements in the OSS platform.",
+        "eligibility": [
+          "Registered tenant or landlord with a recorded private house rental contract in the system"
+        ],
+        "documents": [
+          "Registered Rental Agreement ID",
+          "Payment Schedule / Invoice Details",
+          "Proof of Transaction"
+        ]
+      },
+      {
+        "title": "Issuance of License for Slaughtering Service",
+        "captureStatus": "Screenshot Started",
+        "serviceCode": "MUN-12",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Slaughtering License & Hygiene Inspection Fee",
+        "overview": "Covers applying for a municipal slaughtering license, undergoing sanitary/veterinary facility inspection, and receiving authorization to operate.",
+        "eligibility": [
+          "Applicant operating a compliant slaughtering facility meeting hygiene, waste management, and veterinary standards"
+        ],
+        "documents": [
+          "Business / Applicant Identification & Trade/Entity Details",
+          "Facility Layout, Drainage & Waste Disposal Plan",
+          "Sanitary & Veterinary Pre-Licensing Inspection Report"
+        ]
+      },
+      {
+        "title": "Renewal of License for Slaughtering Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-13",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Annual License Renewal Fee",
+        "overview": "Explains renewing an existing slaughtering license after verifying continued hygiene compliance, waste handling, and absence of unresolved violations.",
+        "eligibility": [
+          "Existing slaughtering license holder in compliance with public health and environmental rules"
+        ],
+        "documents": [
+          "Existing Slaughtering License Details",
+          "Annual Hygiene & Inspection Clearance",
+          "Fee Payment Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of License for Slaughtering Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-14",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "No Fee / Closure Clearance",
+        "overview": "Details voluntary surrender or regulatory cancellation of a slaughtering license and updating municipal business registries.",
+        "eligibility": [
+          "License holder ceasing slaughtering operations or authorized municipal/health regulator"
+        ],
+        "documents": [
+          "License Cancellation Application or Regulatory Order",
+          "Facility Closure & Waste Clearance Note"
+        ]
+      },
+      {
+        "title": "Issuance of Development Infrastructure Support Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-15",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "Infrastructure Support & Engineering Assessment Fee",
+        "overview": "Guides applicants requesting municipal infrastructure support (such as access roads, drainage, or utility corridors) for approved projects or neighborhoods.",
+        "eligibility": [
+          "Project developer, community group, or institutional applicant with approved site/project credentials"
+        ],
+        "documents": [
+          "Infrastructure Support Request Form",
+          "Site Location Map & Project Approval Reference",
+          "Engineering / Technical Requirement Summary"
+        ]
+      },
+      {
+        "title": "Renewal of Development Infrastructure Support Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-16",
+        "processingTime": "5â€“7 Working Days",
+        "feeType": "Extension / Renewal Assessment Fee",
+        "overview": "Covers renewing or extending ongoing municipal development infrastructure support arrangements for multi-phase projects.",
+        "eligibility": [
+          "Applicant with an active or expiring municipal infrastructure support arrangement"
+        ],
+        "documents": [
+          "Existing Infrastructure Support Reference",
+          "Updated Implementation Schedule & Progress Report"
+        ]
+      },
+      {
+        "title": "Cancellation of Development Infrastructure Support Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-17",
+        "processingTime": "3â€“6 Working Days",
+        "feeType": "Administrative Settlement (If Applicable)",
+        "overview": "Documents cancelling or closing out a municipal development infrastructure support request or agreement.",
+        "eligibility": [
+          "Requesting party or municipal engineering authority"
+        ],
+        "documents": [
+          "Cancellation Request or Project Completion/Closure Memo",
+          "Cost & Resource Reconciliation Record"
+        ]
+      },
+      {
+        "title": "Reclaiming a Previously Leased Government House Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-18",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "As Prescribed by Housing Reclaim Rules",
+        "overview": "Covers the legal and administrative workflow for reclaiming a previously leased government house in accordance with lease terms and municipal housing regulations.",
+        "eligibility": [
+          "Eligible claimant or municipal housing authority acting under statutory/contractual reclaim provisions"
+        ],
+        "documents": [
+          "Reclaim Application & Supporting Legal/Lease Documentation",
+          "Prior Lease & Occupancy History Records",
+          "Property Inspection & Valuation/Settlement Report"
+        ]
+      },
+      {
+        "title": "Taking over Delegation of a Previously Leased Government House Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-19",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Delegation Transfer / Administrative Fee",
+        "overview": "Outlines transferring or taking over delegated management/occupancy rights of a previously leased government house with proper verification.",
+        "eligibility": [
+          "Authorized delegatee and transferring party or municipal housing office"
+        ],
+        "documents": [
+          "Delegation / Authorization Instrument",
+          "Identification of Parties",
+          "Underlying Lease & Property Status Verification"
+        ]
+      },
+      {
+        "title": "Reclaiming a Trust House and Receiving its Replacement Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-20",
+        "processingTime": "10â€“21 Working Days",
+        "feeType": "Per Trust House & Replacement Policy",
+        "overview": "Guides rightful claimants through trust house verification, reclaim review, and replacement house allocation when direct restoration is governed by policy.",
+        "eligibility": [
+          "Verified rightful heir/claimant or legal representative for a qualifying trust property"
+        ],
+        "documents": [
+          "Proof of Claim / Legal Heirship or Trust Documentation",
+          "Historical Property & Trust Records",
+          "Municipal Verification & Replacement Determination"
+        ]
+      },
+      {
+        "title": "House Transfer Service",
+        "captureStatus": null,
+        "serviceCode": "MUN-21",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Transfer Duty, Registration & Service Fees",
+        "overview": "Covers verifying ownership/eligibility, checking tax and municipal clearances, and executing a house transfer record in the OSS platform.",
+        "eligibility": [
+          "Transferor and transferee (or legally authorized representatives) with valid property documentation"
+        ],
+        "documents": [
+          "House Transfer Application & Sale/Transfer Agreement",
+          "Title / Ownership & Municipal Tax Clearance",
+          "Valid IDs of Involved Parties"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-investment",
+    "number": "02",
+    "title": "Investment Services",
+    "code": "INV",
+    "department": "Oromia Investment Commission / OSS Investment Desk",
+    "description": "Covers investment project reception, agreements, licensing, renewals, expansions, land & capital permits, ownership/project type changes, potential land, incentives, board decisions, and policy resources.",
+    "submodules": [
+      {
+        "title": "Investment Project Reception Service",
+        "serviceCode": "INV-01",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Per Oromia Investment Tariff Schedule",
+        "overview": "Introduces new domestic or foreign investment proposals into the OSS workflow, capturing project profile, sector classification, and initial feasibility details.",
+        "eligibility": [
+          "Prospective domestic or foreign investor or authorized representative"
+        ],
+        "documents": [
+          "Investment Project Proposal / Profile",
+          "Investor Identification or Incorporation Documents",
+          "Estimated Capital & Employment Plan"
+        ]
+      },
+      {
+        "title": "Investment Project Agreement Service",
+        "serviceCode": "INV-02",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Per Investment Agreement Schedule",
+        "overview": "Manages drafting, review, compliance alignment, and execution of formal investment agreements between the investor and the relevant Oromia investment authority.",
+        "eligibility": [
+          "Approved investment applicant meeting sector and capital prerequisites"
+        ],
+        "documents": [
+          "Approved Project Concept/Proposal",
+          "Investor Credentials & Power of Attorney (if applicable)",
+          "Draft Investment Agreement Terms"
+        ]
+      },
+      {
+        "title": "Investment License Issuance Service",
+        "serviceCode": "INV-03",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Investment License Issuance Fee",
+        "overview": "Covers reviewing investment applications and issuing an official Oromia Investment License to commence project establishment.",
+        "eligibility": [
+          "Qualified investor meeting minimum capital and sectoral licensing requirements"
+        ],
+        "documents": [
+          "Completed Investment License Application",
+          "Business Profile & Capital Verification",
+          "Incorporation / Registration & ID Documents"
+        ]
+      },
+      {
+        "title": "Investment License Renewal Service",
+        "serviceCode": "INV-04",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Annual/Period License Renewal Fee",
+        "overview": "Provides the workflow for renewing an active investment license and recording current implementation milestones.",
+        "eligibility": [
+          "Existing investment license holder submitting renewal prior to or following expiry per rules"
+        ],
+        "documents": [
+          "Existing Investment License Details",
+          "Project Implementation / Progress Report",
+          "Renewal Fee Payment Confirmation"
+        ]
+      },
+      {
+        "title": "Replacement of Investment License Service",
+        "serviceCode": "INV-05",
+        "processingTime": "2â€“4 Working Days",
+        "feeType": "License Replacement Fee",
+        "overview": "Covers issuing a duplicate/replacement investment license when the original certificate is lost, damaged, or defaced.",
+        "eligibility": [
+          "Registered investment license holder"
+        ],
+        "documents": [
+          "Replacement Request & Declaration of Loss/Damage",
+          "Police Report (if lost) or Damaged Original Certificate",
+          "Investor ID / Authorization"
+        ]
+      },
+      {
+        "title": "Investment License Cancellation Service",
+        "serviceCode": "INV-06",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Administrative Closure / Clearance",
+        "overview": "Details voluntary surrender or regulatory cancellation of an investment license and updating project registry status.",
+        "eligibility": [
+          "License holder requesting cancellation or authorized investment regulator"
+        ],
+        "documents": [
+          "Cancellation Application or Regulatory Review Record",
+          "Project Status & Incentive/Land Clearance"
+        ]
+      },
+      {
+        "title": "Investment Expansion Permit Service",
+        "serviceCode": "INV-07",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Expansion Permit Fee",
+        "overview": "Guides investors expanding production capacity, product lines, or operational scope under an existing investment project.",
+        "eligibility": [
+          "Licensed investor with an active project proposing operational expansion"
+        ],
+        "documents": [
+          "Expansion Application & Revised Project Plan",
+          "Current Investment License & Implementation Report",
+          "Additional Capital / Machinery Summary"
+        ]
+      },
+      {
+        "title": "Investment Project Land Decision Permit Service",
+        "serviceCode": "INV-08",
+        "processingTime": "10â€“20 Working Days",
+        "feeType": "Land Allocation & Processing Fee",
+        "overview": "Covers evaluating land requests for approved investment projects and issuing land decision permits in coordination with relevant land authorities.",
+        "eligibility": [
+          "Licensed/approved investor requiring land for project execution"
+        ],
+        "documents": [
+          "Land Request Application & Site Specifications",
+          "Investment License / Project Approval",
+          "Environmental & Land-Use Compatibility Checklist"
+        ]
+      },
+      {
+        "title": "Private Land Investment Project Permit Service",
+        "serviceCode": "INV-09",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Permit Processing Fee",
+        "overview": "Supports investors utilizing privately held/leased land for approved investment activities, verifying land rights and project alignment.",
+        "eligibility": [
+          "Investor holding or legally securing private land for an eligible investment project"
+        ],
+        "documents": [
+          "Private Land Ownership / Lease Evidence",
+          "Investment Project Approval / License",
+          "Project Site & Activity Plan"
+        ]
+      },
+      {
+        "title": "Investment Capital Expansion Permit Service",
+        "serviceCode": "INV-10",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Capital Expansion Fee",
+        "overview": "Records and approves increases in registered investment capital across equity, loans, or reinvested earnings.",
+        "eligibility": [
+          "Licensed investor increasing project capital"
+        ],
+        "documents": [
+          "Capital Expansion Request",
+          "Updated Financial / Capital Source Documentation",
+          "Current Investment License Reference"
+        ]
+      },
+      {
+        "title": "Construction and Machinery Requirements Service",
+        "serviceCode": "INV-11",
+        "processingTime": "4â€“8 Working Days",
+        "feeType": "Verification / Duty-Free or Project Schedule Fee",
+        "overview": "Covers reviewing and approving bills of quantities/lists for construction materials and capital machinery needed for project setup.",
+        "eligibility": [
+          "Licensed investor executing project construction or equipment procurement"
+        ],
+        "documents": [
+          "Machinery / Construction Material Schedule (BOQ)",
+          "Project Implementation Plan",
+          "Investment License Reference"
+        ]
+      },
+      {
+        "title": "Change of Investment Project Type Service",
+        "serviceCode": "INV-12",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Amendment / Re-classification Fee",
+        "overview": "Handles transitioning an investment project from one permitted sector or project type to another.",
+        "eligibility": [
+          "Licensed investor requesting a change in project type/activity"
+        ],
+        "documents": [
+          "Project Type Change Request & Justification",
+          "Revised Business/Technical Plan",
+          "Existing Investment License"
+        ]
+      },
+      {
+        "title": "Investment Owner Change Service",
+        "serviceCode": "INV-13",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Ownership Transfer / Amendment Fee",
+        "overview": "Documents transferring ownership/shareholding of an investment project and vetting incoming owners.",
+        "eligibility": [
+          "Current owner(s) and incoming investor(s) with valid transfer documentation"
+        ],
+        "documents": [
+          "Share/Ownership Transfer Instrument",
+          "Incoming Investor ID / Company Profile",
+          "Tax & Regulatory Clearance"
+        ]
+      },
+      {
+        "title": "Manage Investment Potential Land",
+        "serviceCode": "INV-14",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Internal / Institutional Management Workflow",
+        "overview": "Enables authorized staff to register, update, map, and maintain verified investment-ready land parcels within the OSS platform.",
+        "eligibility": [
+          "Authorized investment and land management officers"
+        ],
+        "documents": [
+          "Land Parcel Survey / Coordinates Record",
+          "Zoning & Infrastructure Availability Data",
+          "Institutional Approval Record"
+        ]
+      },
+      {
+        "title": "Manage Investment Incentive Packages",
+        "serviceCode": "INV-15",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Per Incentive Eligibility Rules",
+        "overview": "Covers configuring, verifying, and tracking fiscal and non-fiscal investment incentives applicable to qualifying projects.",
+        "eligibility": [
+          "Qualifying investment applicants and authorized incentive review officers"
+        ],
+        "documents": [
+          "Incentive Eligibility Application",
+          "Investment License & Sector Qualification Proof",
+          "Capital/Export/Priority Sector Documentation"
+        ]
+      },
+      {
+        "title": "Generate and Manage Investment Board Decision Letters",
+        "serviceCode": "INV-16",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Administrative / Official Issuance",
+        "overview": "Provides workflow steps for drafting, verifying, e-signing/sealing, and archiving formal Investment Board decision letters.",
+        "eligibility": [
+          "Authorized investment secretariat and decision-approving officials"
+        ],
+        "documents": [
+          "Board Resolution / Decision Record",
+          "Case File & Applicant Details",
+          "Official Decision Letter Template"
+        ]
+      },
+      {
+        "title": "Investment Board Agenda Prepare and Decision Management",
+        "serviceCode": "INV-17",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Institutional Governance Workflow",
+        "overview": "Covers compiling investment cases into structured board agendas, recording deliberations, and logging binding board decisions.",
+        "eligibility": [
+          "Investment board secretariat and authorized committee/board members"
+        ],
+        "documents": [
+          "Vetted Investment Case Dossiers",
+          "Agenda Compilation Sheet",
+          "Board Minutes & Decision Log"
+        ]
+      },
+      {
+        "title": "Manage Policy, Strategy, and Promotion Resources",
+        "serviceCode": "INV-18",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Institutional Resource Management",
+        "overview": "Manages published investment policies, strategic sector guides, promotional materials, and investor reference resources in the OSS system.",
+        "eligibility": [
+          "Authorized investment promotion and policy administrators"
+        ],
+        "documents": [
+          "Policy / Strategy / Promotional Document Package",
+          "Approval & Publication Metadata",
+          "Version Control Notes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-mineral",
+    "number": "03",
+    "title": "Mineral Services",
+    "code": "MIN",
+    "department": "Oromia Mineral Development Authority",
+    "description": "Covers mineral research licenses, mineral production licenses (issuance, renewal, cancellation, expansion, transfer), and mineral supply competence certificates.",
+    "submodules": [
+      {
+        "title": "Mineral Research License Issuance Service",
+        "serviceCode": "MIN-01",
+        "processingTime": "7â€“15 Working Days",
+        "feeType": "Mineral Research License & Cadastral Fee",
+        "overview": "Guides applicants through applying for a mineral research/exploration license, verifying open coordinates, and submitting geological work programs.",
+        "eligibility": [
+          "Eligible applicant meeting mineral licensing and technical/financial requirements"
+        ],
+        "documents": [
+          "Mineral Research License Application",
+          "Boundary Coordinates & Work Program",
+          "Applicant Identity / Legal Registration & Financial Proof"
+        ]
+      },
+      {
+        "title": "Mineral Research License Renewal Service",
+        "serviceCode": "MIN-02",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Research License Renewal Fee",
+        "overview": "Covers renewing a mineral research license upon submitting exploration progress reports and meeting statutory obligations.",
+        "eligibility": [
+          "Active mineral research licensee in good standing"
+        ],
+        "documents": [
+          "Existing Mineral Research License",
+          "Exploration Progress & Expenditure Report",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Mineral Research License Cancellation Service",
+        "serviceCode": "MIN-03",
+        "processingTime": "5â€“7 Working Days",
+        "feeType": "Site Rehabilitation / Closure Verification",
+        "overview": "Handles surrender or cancellation of a mineral research license, including site inspection and environmental/rehabilitation verification.",
+        "eligibility": [
+          "Mineral research licensee or authorized mineral regulator"
+        ],
+        "documents": [
+          "Cancellation / Surrender Application",
+          "Final Exploration & Site Rehabilitation Report",
+          "Inspection Clearance"
+        ]
+      },
+      {
+        "title": "Mineral Production License Issuance Service",
+        "serviceCode": "MIN-04",
+        "processingTime": "10â€“20 Working Days",
+        "feeType": "Production License, Area & Royalty/Statutory Fees",
+        "overview": "Covers applying for and obtaining a mineral production/mining license supported by feasibility/mining plans and environmental clearances.",
+        "eligibility": [
+          "Qualified applicant meeting mining technical, financial, and environmental requirements"
+        ],
+        "documents": [
+          "Mineral Production License Application",
+          "Mining & Feasibility Plan",
+          "Environmental Clearance & Land/Community Alignment"
+        ]
+      },
+      {
+        "title": "Mineral Production License Renewal Service",
+        "serviceCode": "MIN-05",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "Production License Renewal Fee",
+        "overview": "Details renewing an existing mineral production license based on reserve status, production reports, and compliance records.",
+        "eligibility": [
+          "Licensed mineral producer in compliance with licensing and environmental terms"
+        ],
+        "documents": [
+          "Current Production License",
+          "Production, Royalty & Reserve Report",
+          "Compliance & Inspection Clearance"
+        ]
+      },
+      {
+        "title": "Mineral Production License Cancellation Service",
+        "serviceCode": "MIN-06",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "Closure & Rehabilitation Verification",
+        "overview": "Outlines cancelling or revoking a mineral production license and verifying mine closure and environmental restoration obligations.",
+        "eligibility": [
+          "Production license holder or mineral regulatory authority"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Enforcement Record",
+          "Mine Closure & Rehabilitation Report",
+          "Royalty & Statutory Settlement Statement"
+        ]
+      },
+      {
+        "title": "Mineral Production License Expansion Service",
+        "serviceCode": "MIN-07",
+        "processingTime": "7â€“15 Working Days",
+        "feeType": "Expansion Area / Capacity Fee",
+        "overview": "Covers expanding licensed mining boundaries or production capacity after verifying area availability and technical/environmental readiness.",
+        "eligibility": [
+          "Existing mineral production licensee with compliant operations"
+        ],
+        "documents": [
+          "Expansion Application & Proposed Coordinates/Plan",
+          "Updated Technical & Environmental Assessment",
+          "Current License Details"
+        ]
+      },
+      {
+        "title": "Mineral Production License Transfer Service",
+        "serviceCode": "MIN-08",
+        "processingTime": "7â€“15 Working Days",
+        "feeType": "License Transfer Fee",
+        "overview": "Guides transferring a mineral production license to an eligible transferee following technical, financial, and legal vetting.",
+        "eligibility": [
+          "Current licensee and qualified transferee meeting mineral licensing criteria"
+        ],
+        "documents": [
+          "Transfer Application & Transfer Agreement",
+          "Transferee Qualification & Financial/Technical Proof",
+          "Compliance & Royalty Clearance"
+        ]
+      },
+      {
+        "title": "Issuance of Mineral Supply Competence Service",
+        "serviceCode": "MIN-09",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Supply Competence Certificate Fee",
+        "overview": "Covers verifying supplier credentials, storage/handling capability, and issuing a Mineral Supply Competence Certificate.",
+        "eligibility": [
+          "Applicant seeking authorization to supply/trade regulated mineral commodities"
+        ],
+        "documents": [
+          "Competence Certificate Application",
+          "Business Registration & Identity Documents",
+          "Supply Capability & Compliance Records"
+        ]
+      },
+      {
+        "title": "Renewal of Mineral Supply Competence Service",
+        "serviceCode": "MIN-10",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Competence Renewal Fee",
+        "overview": "Explains renewing a Mineral Supply Competence Certificate upon verifying ongoing compliance and supply records.",
+        "eligibility": [
+          "Existing Mineral Supply Competence certificate holder"
+        ],
+        "documents": [
+          "Existing Competence Certificate",
+          "Supply Activity & Compliance Summary",
+          "Renewal Fee Payment Receipt"
+        ]
+      },
+      {
+        "title": "Mineral Supply Competence Certificate Cancellation Service",
+        "serviceCode": "MIN-11",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Cancellation Record",
+        "overview": "Details cancelling or revoking a Mineral Supply Competence Certificate upon request or regulatory non-compliance.",
+        "eligibility": [
+          "Certificate holder or authorized mineral regulatory officer"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Findings",
+          "Certificate Reference & Clearance Record"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-consultant",
+    "number": "04",
+    "title": "Consultant Management and Proposal Handling",
+    "code": "CNS",
+    "department": "OSS Procurement & Advisory Management",
+    "description": "Covers consultant registration, assignment to projects/evaluations, and structured consultant proposal submissions.",
+    "submodules": [
+      {
+        "title": "Consultant Registration",
+        "serviceCode": "CNS-01",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Registration Fee (If Applicable)",
+        "overview": "Guides individual consultants or consulting firms through creating a profile, uploading qualifications and portfolio evidence, and becoming registered in OSS.",
+        "eligibility": [
+          "Individual technical/advisory consultants or registered consulting firms"
+        ],
+        "documents": [
+          "Consultant Profile & Registration Form",
+          "CVs, Qualifications & Past Experience Portfolio",
+          "Tax / Business Registration & ID Documents"
+        ]
+      },
+      {
+        "title": "Consultant Assignment",
+        "serviceCode": "CNS-02",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Internal / Project Assignment Workflow",
+        "overview": "Covers matching, vetting, and assigning registered consultants to specific projects, assessments, or review tasks with clear terms of reference.",
+        "eligibility": [
+          "Authorized project/procurement coordinators and registered consultants"
+        ],
+        "documents": [
+          "Terms of Reference (TOR) / Assignment Scope",
+          "Selected Consultant Profile & Conflict-of-Interest Check",
+          "Assignment Approval Record"
+        ]
+      },
+      {
+        "title": "Consultant Proposal Submission",
+        "serviceCode": "CNS-03",
+        "processingTime": "Per Call / Evaluation Schedule",
+        "feeType": "Proposal Submission Fee (Where Specified)",
+        "overview": "Details preparing, validating, and submitting technical and financial proposals against open assignments or calls within the OSS portal.",
+        "eligibility": [
+          "Eligible registered consultants responding to an active call or assignment request"
+        ],
+        "documents": [
+          "Technical Proposal & Methodology",
+          "Financial / Fee Proposal (as required)",
+          "Supporting Certificates & Declarations"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-supply-chain",
+    "number": "05",
+    "title": "Supply Chain Management App",
+    "code": "SCM",
+    "department": "Oromia Supply Chain & Market Operations",
+    "description": "Covers supplier/distributor/retailer registration, product information & price requests, market & supply support, logistics/transportation permits, and product receiver registration.",
+    "submodules": [
+      {
+        "title": "Supplier, Distributor & Retailer Registration Service",
+        "serviceCode": "SCM-01",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Registration Fee (If Applicable)",
+        "overview": "Registers suppliers, distributors, and retailers in the Supply Chain Management App so their roles, warehouses, and product lines are verified.",
+        "eligibility": [
+          "Businesses operating as suppliers, distributors, or retailers within the supply chain"
+        ],
+        "documents": [
+          "Entity Registration & Trade/Business Details",
+          "Warehouse / Outlet Location Details",
+          "Authorized Representative ID"
+        ]
+      },
+      {
+        "title": "Product Information and Price Request Service",
+        "serviceCode": "SCM-02",
+        "processingTime": "1â€“3 Working Days",
+        "feeType": "Standard Service / Inquiry Workflow",
+        "overview": "Enables stakeholders to request verified product specifications, availability, and price information through the supply chain system.",
+        "eligibility": [
+          "Registered supply chain participants or authorized institutional buyers"
+        ],
+        "documents": [
+          "Product Specification & Quantity Inquiry",
+          "Supplier / Catalogue Reference",
+          "Delivery Location & Timeline Details"
+        ]
+      },
+      {
+        "title": "Market & Supply Support Service",
+        "serviceCode": "SCM-03",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Support / Facilitation Workflow",
+        "overview": "Provides structured market linkage, supply bottleneck resolution, and operational support for registered supply chain actors.",
+        "eligibility": [
+          "Registered suppliers, distributors, retailers, or cooperatives"
+        ],
+        "documents": [
+          "Market / Supply Support Request Form",
+          "Commodity & Volume Details",
+          "Supporting Operational Evidence"
+        ]
+      },
+      {
+        "title": "Logistics and Transportation Permit Service",
+        "serviceCode": "SCM-04",
+        "processingTime": "1â€“4 Working Days",
+        "feeType": "Logistics / Transport Permit Fee",
+        "overview": "Covers requesting and obtaining transport/logistics permits for moving regulated or scheduled supply chain goods along approved routes.",
+        "eligibility": [
+          "Registered logistics operators, suppliers, or distributors with compliant vehicles"
+        ],
+        "documents": [
+          "Transport Permit Application",
+          "Vehicle & Driver Credentials",
+          "Cargo Manifest, Origin & Destination Details"
+        ]
+      },
+      {
+        "title": "Product Receivers Registration Services",
+        "serviceCode": "SCM-05",
+        "processingTime": "2â€“4 Working Days",
+        "feeType": "Registration Fee (If Applicable)",
+        "overview": "Registers institutional, commercial, or distribution point product receivers to ensure accurate dispatch and receipt tracking.",
+        "eligibility": [
+          "Authorized receiving entities, depots, or institutional buyers"
+        ],
+        "documents": [
+          "Receiver Entity Details & Receiving Site Address",
+          "Authorized Receiver Signatory List",
+          "Identification & Verification Records"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-tourism",
+    "number": "06",
+    "title": "Tourism",
+    "code": "TRM",
+    "department": "Oromia Tourism Commission",
+    "description": "Covers competence verification and establishments competence licenses (issuance, renewal, and cancellation) for tourism institutions and hospitality establishments.",
+    "submodules": [
+      {
+        "title": "Competence Verification for Tourism Institutions Service",
+        "serviceCode": "TRM-01",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Competence Verification Fee",
+        "overview": "Verifies operational standards, staffing, and service quality for tourism institutions applying for competence verification.",
+        "eligibility": [
+          "Tourism institutions, tour operators, or related tourism service providers"
+        ],
+        "documents": [
+          "Competence Verification Application",
+          "Business Registration & Staff Qualification List",
+          "Service Standards & Facility Checklist"
+        ]
+      },
+      {
+        "title": "Competence Verification for Tourism Institutions Renewal Service",
+        "serviceCode": "TRM-02",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Verification Renewal Fee",
+        "overview": "Covers renewing competence verification for existing tourism institutions after periodic quality and compliance checks.",
+        "eligibility": [
+          "Tourism institutions with existing or expiring competence verification"
+        ],
+        "documents": [
+          "Existing Verification Certificate",
+          "Quality & Operational Compliance Report",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of Tourism Institutions Competence Verification Service",
+        "serviceCode": "TRM-03",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Closure / Clearance",
+        "overview": "Handles cancelling or revoking competence verification for a tourism institution upon request or compliance breach.",
+        "eligibility": [
+          "Tourism institution management or authorized tourism regulator"
+        ],
+        "documents": [
+          "Cancellation Request or Inspection/Compliance Report",
+          "Certificate Reference & Clearance"
+        ]
+      },
+      {
+        "title": "Establishments Competence License Issuance Service",
+        "serviceCode": "TRM-04",
+        "processingTime": "5â€“12 Working Days",
+        "feeType": "Establishment Competence License Fee",
+        "overview": "Guides hotels, lodges, resorts, and hospitality establishments through inspection and issuance of a competence license.",
+        "eligibility": [
+          "Tourism and hospitality establishments meeting grading/competence criteria"
+        ],
+        "documents": [
+          "Establishment License Application",
+          "Facility & Safety/Hygiene Inspection Report",
+          "Ownership / Business Registration Documents"
+        ]
+      },
+      {
+        "title": "Establishments Competence License Renewal Service",
+        "serviceCode": "TRM-05",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Establishment License Renewal Fee",
+        "overview": "Covers renewing competence licenses for tourism establishments following standard re-inspection and fee payment.",
+        "eligibility": [
+          "Licensed tourism establishments renewing their competence license"
+        ],
+        "documents": [
+          "Current Competence License",
+          "Re-inspection / Compliance Clearance",
+          "Renewal Fee Payment Confirmation"
+        ]
+      },
+      {
+        "title": "Establishments Competence License Cancellation Service",
+        "serviceCode": "TRM-06",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Closure / Clearance",
+        "overview": "Documents voluntary or regulatory cancellation of an establishment competence license.",
+        "eligibility": [
+          "Establishment operator or tourism regulatory authority"
+        ],
+        "documents": [
+          "Cancellation Application or Regulatory Order",
+          "License Details & Closure Verification"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-eia",
+    "number": "07",
+    "title": "Environmental Protection / EIA",
+    "code": "EIA",
+    "department": "Oromia Environmental Protection Authority",
+    "description": "Covers Environmental Impact Assessment (EIA) verification to ensure projects meet environmental safeguards and sustainability standards.",
+    "submodules": [
+      {
+        "title": "Environmental Impact Assessment Verification Service",
+        "serviceCode": "EIA-01",
+        "processingTime": "10â€“21 Working Days",
+        "feeType": "EIA Review & Verification Fee",
+        "overview": "Walks applicants and environmental reviewers through submitting EIA reports/screening documents, site/technical review, and receiving EIA verification.",
+        "eligibility": [
+          "Project proponents undertaking projects requiring environmental impact assessment or screening"
+        ],
+        "documents": [
+          "EIA Study Report / Environmental Management Plan (EMP)",
+          "Project Description, Site Map & Feasibility Summary",
+          "Public Consultation / Stakeholder Notes (as applicable)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-cooperative",
+    "number": "08",
+    "title": "Cooperative Society",
+    "code": "COOP",
+    "department": "Oromia Cooperative Promotion Agency",
+    "description": "Covers approval of newly formed cooperative societies and legal/operational merging of existing cooperatives.",
+    "submodules": [
+      {
+        "title": "New Cooperative Approval Service",
+        "serviceCode": "COOP-01",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Cooperative Registration / Approval Fee",
+        "overview": "Guides founding members through submitting cooperative bylaws, founding minutes, and member lists to obtain official approval.",
+        "eligibility": [
+          "Founding group of eligible members meeting minimum membership and cooperative rules"
+        ],
+        "documents": [
+          "Cooperative Approval Application & Founding Minutes",
+          "Proposed Bylaws & Initial Capital/Share Summary",
+          "Founding Members Identification List"
+        ]
+      },
+      {
+        "title": "Merging of Cooperatives Service",
+        "serviceCode": "COOP-02",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "Merger Processing & Registration Fee",
+        "overview": "Covers consolidating two or more cooperative societies into a merged entity, including member resolutions and asset/liability transfer.",
+        "eligibility": [
+          "Cooperative societies with approved general assembly merger resolutions"
+        ],
+        "documents": [
+          "Merger Application & General Assembly Resolutions",
+          "Asset, Liability & Share Consolidation Statement",
+          "Merged Cooperative Bylaws & Existing Certificates"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-communication",
+    "number": "09",
+    "title": "Communication Service",
+    "code": "COM",
+    "department": "Oromia Communication & Public Information Services",
+    "description": "Covers issuance and renewal of permits for banners and sound advertisements.",
+    "submodules": [
+      {
+        "title": "Banners and Sound Advertisement Permit Issuance Letter Service",
+        "serviceCode": "COM-01",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Advertisement Permit Fee",
+        "overview": "Explains how applicants submit banner artwork/text, sound advertisement schedules, and location/time details to receive an official permit letter.",
+        "eligibility": [
+          "Businesses, institutions, or event organizers seeking banner or sound advertisement permission"
+        ],
+        "documents": [
+          "Permit Application Form",
+          "Banner Design / Message Content & Sound Schedule",
+          "Target Locations, Dates & Applicant ID"
+        ]
+      },
+      {
+        "title": "Banners and Sound Advertisement Permit Renewal Service",
+        "serviceCode": "COM-02",
+        "processingTime": "2â€“4 Working Days",
+        "feeType": "Permit Renewal Fee",
+        "overview": "Covers extending or renewing an existing banner and sound advertisement permit for an additional approved period.",
+        "eligibility": [
+          "Existing advertisement permit holder with compliant prior display/broadcast"
+        ],
+        "documents": [
+          "Previous Advertisement Permit Reference",
+          "Updated Schedule / Location Details",
+          "Renewal Fee Payment Receipt"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-labor-social",
+    "number": "10",
+    "title": "Labor & Social Affairs Services",
+    "code": "LSA",
+    "department": "Oromia Bureau of Labor & Social Affairs",
+    "description": "Covers professional employee agreement verification, private employment agency licensing (issuance, renewal, cancellation), specific professional association licenses, and unemployment cards.",
+    "submodules": [
+      {
+        "title": "Professional Employee Agreement Verification Service",
+        "serviceCode": "LSA-01",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Agreement Verification Fee (If Applicable)",
+        "overview": "Verifies employment agreements for professional staff to ensure alignment with labor standards, terms of employment, and documentation rules.",
+        "eligibility": [
+          "Employers and professional employees submitting employment contracts for verification"
+        ],
+        "documents": [
+          "Signed Employment Agreement",
+          "Employer & Employee Identification / Credentials",
+          "Job Role & Compensation Terms Summary"
+        ]
+      },
+      {
+        "title": "Private Agency New License Issuance Service",
+        "serviceCode": "LSA-02",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "Private Agency License Fee",
+        "overview": "Guides applicants through vetting, guarantees/compliance checks, and issuing a new private employment agency license.",
+        "eligibility": [
+          "Applicants meeting statutory requirements to operate a private employment agency"
+        ],
+        "documents": [
+          "New Agency License Application",
+          "Business Registration & Applicant Vetting Documents",
+          "Operational Compliance & Guarantee Documentation"
+        ]
+      },
+      {
+        "title": "Private Agency License Renewal Service",
+        "serviceCode": "LSA-03",
+        "processingTime": "4â€“8 Working Days",
+        "feeType": "Agency License Renewal Fee",
+        "overview": "Covers renewing a private employment agency license upon reviewing operational reports and compliance standing.",
+        "eligibility": [
+          "Licensed private employment agency in good regulatory standing"
+        ],
+        "documents": [
+          "Existing Agency License",
+          "Placement & Operational Compliance Report",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Private Agency License Cancellation Service",
+        "serviceCode": "LSA-04",
+        "processingTime": "4â€“7 Working Days",
+        "feeType": "Closure & Settlement Verification",
+        "overview": "Documents voluntary surrender or regulatory cancellation of a private employment agency license and handling of pending obligations.",
+        "eligibility": [
+          "Agency operator or labor regulatory authority"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Decision",
+          "Pending Placement / Obligation Settlement Record",
+          "Original License Details"
+        ]
+      },
+      {
+        "title": "Specific Professional Association License Service",
+        "serviceCode": "LSA-05",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Association License Fee",
+        "overview": "Covers licensing specific professional associations after reviewing their charter, membership criteria, and governance documents.",
+        "eligibility": [
+          "Qualifying professional association group meeting statutory requirements"
+        ],
+        "documents": [
+          "License Application & Founding Minutes",
+          "Association Charter / Bylaws",
+          "Member Credentials & Leadership Roster"
+        ]
+      },
+      {
+        "title": "Unemployment Card Issuance Service",
+        "serviceCode": "LSA-06",
+        "processingTime": "1â€“3 Working Days",
+        "feeType": "Free / Nominal Card Fee as Applicable",
+        "overview": "Guides jobseekers through registering their status, verifying eligibility, and receiving an official unemployment card for employment support programs.",
+        "eligibility": [
+          "Eligible unemployed jobseekers registered with labor/employment services"
+        ],
+        "documents": [
+          "Applicant Identification Document",
+          "Unemployment / Jobseeker Registration Details",
+          "Supporting Employment Status Declaration"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-displaced-community",
+    "number": "11",
+    "title": "Oromia Development Displaced Community Services (Tajaajiloota Hawaasa Sababa Misoomaatiin Buqqa'anii Oromiyaa)",
+    "code": "DDC",
+    "department": "Oromia Development Displaced Community Support Program",
+    "description": "Covers development fund loan services in English and Afaan Oromo (Tajaajila Liqii Fandii Misoomaa) for communities displaced due to development projects.",
+    "submodules": [
+      {
+        "title": "Development Fund Loan Service",
+        "serviceCode": "DDC-01",
+        "processingTime": "7â€“15 Working Days",
+        "feeType": "Development Fund Loan Terms & Administrative Charges",
+        "overview": "Guides eligible members or groups affected by development displacement through applying for, reviewing, and tracking Development Fund loans.",
+        "eligibility": [
+          "Verified individuals, households, or groups affected by development-induced displacement"
+        ],
+        "documents": [
+          "Loan Application & Livelihood/Business Plan",
+          "Displacement Verification / Beneficiary Record",
+          "Identification & Repayment/Guarantee Details"
+        ]
+      },
+      {
+        "title": "Tajaajila Liqii Fandii Misoomaa",
+        "serviceCode": "DDC-02",
+        "processingTime": "7â€“15 Working Days",
+        "feeType": "Haala Liqii Fandii Misoomaa fi Kaffaltii Bulchiinsaa",
+        "overview": "Afaan Oromo manual entry for Tajaajila Liqii Fandii Misoomaa: hawaasa sababa misoomaatiin buqqaâ€™an deeggaruuf iyyannoo liqii dhiyeessuu, qorachuu, mirkaneessuu fi hordofuu.",
+        "eligibility": [
+          "Jiraattota / hawaasa sababa misoomaatiin buqqaâ€™anii ragaa qabanii fi ulaagaa guutan"
+        ],
+        "documents": [
+          "Unka Iyyannoo Liqii fi Karoora Hojii / Misoomaa",
+          "Ragaa Buqqaâ€™uu / Mirkaneessa Fayyadamummaa",
+          "Eenyummaa fi Ragaa Wabii / Kaffaltii"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-health",
+    "number": "12",
+    "title": "Health Services",
+    "code": "HLT",
+    "department": "Oromia Regional Health Bureau / Regulatory Services",
+    "description": "Covers community health insurance (provision and renewal), private health facility licensing (issuance, renewal, cancellation), and commercial facility hygiene certificates.",
+    "submodules": [
+      {
+        "title": "Community Health Insurance Provision Service",
+        "serviceCode": "HLT-01",
+        "processingTime": "1â€“4 Working Days",
+        "feeType": "Community Health Insurance Contribution / Membership Fee",
+        "overview": "Guides households and eligible members through enrolling in Community Health Insurance (CBHI) and obtaining coverage confirmation.",
+        "eligibility": [
+          "Eligible households and members residing within participating health insurance catchment areas"
+        ],
+        "documents": [
+          "Household / Member Registration Details",
+          "Kebele / Family Roster & IDs",
+          "Contribution Payment Confirmation"
+        ]
+      },
+      {
+        "title": "Community Health Insurance Renewal Service",
+        "serviceCode": "HLT-02",
+        "processingTime": "1â€“3 Working Days",
+        "feeType": "Annual Contribution Renewal Fee",
+        "overview": "Covers renewing active Community Health Insurance membership so healthcare coverage continues without interruption.",
+        "eligibility": [
+          "Existing CBHI member household renewing coverage"
+        ],
+        "documents": [
+          "Existing Membership / Household ID",
+          "Updated Family Roster (if changed)",
+          "Renewal Contribution Receipt"
+        ]
+      },
+      {
+        "title": "Private Health Facility Licensing Service",
+        "serviceCode": "HLT-03",
+        "processingTime": "7â€“15 Working Days",
+        "feeType": "Health Facility Licensing & Inspection Fee",
+        "overview": "Details applying for a license to operate a private health facility, undergoing clinical/structural inspection, and receiving facility approval.",
+        "eligibility": [
+          "Qualified health professionals or licensed entities meeting facility standards"
+        ],
+        "documents": [
+          "Facility Licensing Application",
+          "Premises Floor Plan & Equipment/Staffing List",
+          "Health Regulatory Inspection Report"
+        ]
+      },
+      {
+        "title": "Private Health Facility Renewal License Service",
+        "serviceCode": "HLT-04",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Facility License Renewal Fee",
+        "overview": "Covers renewing an existing private health facility license after verifying continued staffing, hygiene, and regulatory compliance.",
+        "eligibility": [
+          "Licensed private health facility in compliance with health standards"
+        ],
+        "documents": [
+          "Current Facility License",
+          "Annual Compliance & Inspection Record",
+          "Renewal Fee Payment Receipt"
+        ]
+      },
+      {
+        "title": "Private Health Facility License Cancellation Service",
+        "serviceCode": "HLT-05",
+        "processingTime": "4â€“8 Working Days",
+        "feeType": "Closure & Medical Waste Clearance",
+        "overview": "Outlines cancelling or revoking a private health facility license, including patient/record transition and medical waste clearance.",
+        "eligibility": [
+          "Facility licensee closing operations or health regulatory authority"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Inspection Order",
+          "Medical Waste & Patient Record Handover Note",
+          "Facility License Details"
+        ]
+      },
+      {
+        "title": "Commercial Facility Hygiene Certificate Issuance Service",
+        "serviceCode": "HLT-06",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Hygiene Inspection & Certificate Fee",
+        "overview": "Covers inspecting commercial establishments (such as food/service premises) for sanitation and hygiene and issuing a Hygiene Certificate.",
+        "eligibility": [
+          "Commercial establishment operators requiring public health hygiene certification"
+        ],
+        "documents": [
+          "Hygiene Certificate Application",
+          "Premises Sanitation, Water & Waste Setup Details",
+          "Environmental/Public Health Inspection Report"
+        ]
+      },
+      {
+        "title": "Commercial Facility Hygiene Certificate Renewal Service",
+        "serviceCode": "HLT-07",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Hygiene Certificate Renewal Fee",
+        "overview": "Explains renewing a commercial facility hygiene certificate after follow-up sanitation verification.",
+        "eligibility": [
+          "Establishments with an existing or expiring Hygiene Certificate"
+        ],
+        "documents": [
+          "Existing Hygiene Certificate",
+          "Follow-up Sanitation Inspection Clearance",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Commercial Facility Hygiene Certificate Cancellation Service",
+        "serviceCode": "HLT-08",
+        "processingTime": "2â€“5 Working Days",
+        "feeType": "Administrative / Compliance Action",
+        "overview": "Handles cancelling or revoking a commercial facility hygiene certificate due to closure or hygiene non-compliance.",
+        "eligibility": [
+          "Establishment operator or public health inspection authority"
+        ],
+        "documents": [
+          "Cancellation Request or Non-Compliance/Closure Record",
+          "Certificate Reference & Clearance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-education",
+    "number": "13",
+    "title": "Education Services",
+    "code": "EDU",
+    "department": "Oromia Education Bureau / Licensing & Quality Assurance",
+    "description": "Covers private school licensing (issuance, renewal, revocation) and replacement of lost private school licenses.",
+    "submodules": [
+      {
+        "title": "Private School Licensing (Issuance) Service",
+        "serviceCode": "EDU-01",
+        "processingTime": "10â€“20 Working Days",
+        "feeType": "Private School Licensing & Inspection Fee",
+        "overview": "Guides applicants through submitting school establishment documents, classroom/safety/curriculum readiness, and obtaining a Private School License.",
+        "eligibility": [
+          "Qualified applicants or educational institutions meeting private school standards"
+        ],
+        "documents": [
+          "Private School License Application",
+          "School Site, Classroom & Safety Inspection Report",
+          "Leadership, Teacher Qualifications & Curriculum/Operational Plan"
+        ]
+      },
+      {
+        "title": "Private School License Renewal Service",
+        "serviceCode": "EDU-02",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "School License Renewal Fee",
+        "overview": "Covers renewing an existing private school license based on quality assurance evaluation, safety compliance, and operational standing.",
+        "eligibility": [
+          "Licensed private school meeting periodic educational and safety standards"
+        ],
+        "documents": [
+          "Current Private School License",
+          "Quality Assurance & Safety Inspection Report",
+          "Renewal Fee Payment Receipt"
+        ]
+      },
+      {
+        "title": "Revocation of Private School License Service",
+        "serviceCode": "EDU-03",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Regulatory / Student Transition Review",
+        "overview": "Documents revoking a private school license due to regulatory non-compliance or closure, including student placement/record safeguards.",
+        "eligibility": [
+          "Authorized education licensing and regulatory authority"
+        ],
+        "documents": [
+          "Revocation / Closure Assessment & Regulatory Findings",
+          "Student Records & Placement Transition Plan",
+          "License Record"
+        ]
+      },
+      {
+        "title": "Private School Lost License Replacement Service",
+        "serviceCode": "EDU-04",
+        "processingTime": "3â€“6 Working Days",
+        "feeType": "License Replacement Fee",
+        "overview": "Covers issuing a replacement certificate when an official private school license has been lost or destroyed.",
+        "eligibility": [
+          "Authorized representative of a licensed private school"
+        ],
+        "documents": [
+          "Lost License Replacement Request",
+          "Police Report / Sworn Statement of Loss",
+          "School Identification & Existing Registry Record"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod-agri-input",
+    "number": "14",
+    "title": "Agricultural Input Services",
+    "code": "AGR",
+    "department": "Oromia Bureau of Agriculture / Input & Competency Regulation",
+    "description": "Covers competency licenses and certificates across agricultural inputs, veterinary medicine, animal feed processing, artificial insemination (AI), slaughterhouses, poultry farming, and dairy & meat livestock farming.",
+    "submodules": [
+      {
+        "title": "Issuance of Professional Competency License for Agricultural Inputs Service",
+        "serviceCode": "AGR-01",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Competency License Issuance Fee",
+        "overview": "Covers verifying professional qualifications and issuing a competency license for handling or advising on agricultural inputs.",
+        "eligibility": [
+          "Qualified agricultural professionals meeting competency criteria for agricultural inputs"
+        ],
+        "documents": [
+          "Competency License Application",
+          "Academic / Technical Qualification Certificates",
+          "Identification & Experience Verification"
+        ]
+      },
+      {
+        "title": "Renewal of Professional Competency License for Agricultural Inputs Service",
+        "serviceCode": "AGR-02",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Competency License Renewal Fee",
+        "overview": "Explains renewing a professional competency license for agricultural inputs upon verifying continued compliance.",
+        "eligibility": [
+          "Existing agricultural inputs competency license holder"
+        ],
+        "documents": [
+          "Current Competency License",
+          "Continuing Practice / Compliance Summary",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of Professional Competency License for Agricultural Inputs Service",
+        "serviceCode": "AGR-03",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Record",
+        "overview": "Details cancelling or revoking a professional competency license for agricultural inputs.",
+        "eligibility": [
+          "License holder or authorized agricultural regulatory officer"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Review Record",
+          "License Reference & Clearance"
+        ]
+      },
+      {
+        "title": "Issuance of veterinary medicine Competency License Service",
+        "serviceCode": "AGR-04",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Veterinary Medicine Competency Fee",
+        "overview": "Covers vetting veterinary credentials and issuing a competency license for veterinary medicine practice or supply.",
+        "eligibility": [
+          "Qualified veterinary professionals meeting regulatory licensing standards"
+        ],
+        "documents": [
+          "Veterinary Competency Application",
+          "Veterinary Degree / Diploma & Credentials",
+          "ID & Good-Standing Verification"
+        ]
+      },
+      {
+        "title": "Renewal of veterinary medicine Competency License Service",
+        "serviceCode": "AGR-05",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Veterinary Competency Renewal Fee",
+        "overview": "Guides renewing a veterinary medicine competency license after verifying ongoing compliance and practice records.",
+        "eligibility": [
+          "Licensed veterinary medicine competency holder"
+        ],
+        "documents": [
+          "Existing Veterinary Competency License",
+          "Practice & Compliance Record",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of veterinary medicine Competency License Service",
+        "serviceCode": "AGR-06",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Record",
+        "overview": "Covers cancelling or revoking a veterinary medicine competency license upon request or regulatory action.",
+        "eligibility": [
+          "License holder or authorized veterinary regulatory authority"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Findings",
+          "License Details & Clearance"
+        ]
+      },
+      {
+        "title": "Issuance of Professional Competency Certificate in Animal Feed Processing Service",
+        "serviceCode": "AGR-07",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Competency Certificate Fee",
+        "overview": "Outlines verifying technical competency and issuing a certificate for animal feed processing operations.",
+        "eligibility": [
+          "Qualified specialists/operators in animal feed processing"
+        ],
+        "documents": [
+          "Certificate Application",
+          "Technical Training / Qualification Proof",
+          "Identification & Facility/Process Details"
+        ]
+      },
+      {
+        "title": "Renewal of Professional Competency Certificate in Animal Feed Processing Service",
+        "serviceCode": "AGR-08",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Certificate Renewal Fee",
+        "overview": "Covers renewing a professional competency certificate in animal feed processing.",
+        "eligibility": [
+          "Existing certificate holder in animal feed processing"
+        ],
+        "documents": [
+          "Current Competency Certificate",
+          "Activity & Compliance Summary",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of Professional Competency Certificate in Animal Feed Processing Service",
+        "serviceCode": "AGR-09",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Record",
+        "overview": "Details cancelling or revoking a professional competency certificate in animal feed processing.",
+        "eligibility": [
+          "Certificate holder or authorized regulatory body"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Decision",
+          "Certificate Reference & Clearance"
+        ]
+      },
+      {
+        "title": "Issuance License of Professional Competency Artificial Insemination (AI) Service",
+        "serviceCode": "AGR-10",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "AI Competency License Fee",
+        "overview": "Covers verifying technical skills and issuing a professional competency license for Artificial Insemination (AI) services.",
+        "eligibility": [
+          "Trained/certified technicians applying for AI service competency licensing"
+        ],
+        "documents": [
+          "AI Competency License Application",
+          "AI Training & Technical Qualification Certificates",
+          "Identification & Practice Details"
+        ]
+      },
+      {
+        "title": "Renewal License of Professional Competency Artificial Insemination (AI) Service",
+        "serviceCode": "AGR-11",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "AI License Renewal Fee",
+        "overview": "Explains renewing a professional competency license for Artificial Insemination (AI) services.",
+        "eligibility": [
+          "Existing AI competency license holder"
+        ],
+        "documents": [
+          "Current AI Competency License",
+          "Service Delivery & Compliance Record",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation License of Professional Competency Artificial Insemination (AI) Service",
+        "serviceCode": "AGR-12",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Record",
+        "overview": "Documents cancelling or revoking a professional competency license for Artificial Insemination (AI) services.",
+        "eligibility": [
+          "License holder or authorized agricultural regulator"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Action Record",
+          "License Details & Clearance"
+        ]
+      },
+      {
+        "title": "Issuance of Slaughterhouse Competency License Service",
+        "serviceCode": "AGR-13",
+        "processingTime": "7â€“14 Working Days",
+        "feeType": "Slaughterhouse Competency License Fee",
+        "overview": "Covers inspecting operational/technical standards and issuing a slaughterhouse competency license.",
+        "eligibility": [
+          "Applicants operating or managing slaughterhouse operations meeting standards"
+        ],
+        "documents": [
+          "Slaughterhouse Competency Application",
+          "Facility & Technical/Hygiene Documentation",
+          "Inspection & Qualification Records"
+        ]
+      },
+      {
+        "title": "Renewal of Slaughterhouse Competency License Service",
+        "serviceCode": "AGR-14",
+        "processingTime": "4â€“8 Working Days",
+        "feeType": "Slaughterhouse License Renewal Fee",
+        "overview": "Guides renewing a slaughterhouse competency license following inspection and compliance verification.",
+        "eligibility": [
+          "Licensed slaughterhouse competency holder"
+        ],
+        "documents": [
+          "Current Slaughterhouse Competency License",
+          "Inspection & Operational Compliance Report",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of Slaughterhouse Competency License Service",
+        "serviceCode": "AGR-15",
+        "processingTime": "3â€“6 Working Days",
+        "feeType": "Administrative / Closure Verification",
+        "overview": "Covers cancelling or revoking a slaughterhouse competency license.",
+        "eligibility": [
+          "License holder or regulatory authority"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Findings",
+          "License Details & Closure Clearance"
+        ]
+      },
+      {
+        "title": "Issuance of Poultry Farming Competency License Service",
+        "serviceCode": "AGR-16",
+        "processingTime": "5â€“10 Working Days",
+        "feeType": "Poultry Competency License Fee",
+        "overview": "Details verifying biosecurity, management, and technical readiness to issue a poultry farming competency license.",
+        "eligibility": [
+          "Poultry farming operators/professionals meeting competency requirements"
+        ],
+        "documents": [
+          "Poultry Competency License Application",
+          "Biosecurity & Farm Management Plan",
+          "Qualification / Training & ID Documents"
+        ]
+      },
+      {
+        "title": "Renewal of Poultry Farming Competency License Service",
+        "serviceCode": "AGR-17",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Poultry License Renewal Fee",
+        "overview": "Covers renewing a poultry farming competency license upon verifying ongoing biosecurity and compliance.",
+        "eligibility": [
+          "Existing poultry farming competency license holder"
+        ],
+        "documents": [
+          "Current Poultry Competency License",
+          "Biosecurity & Production Compliance Summary",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of Poultry Farming Competency License Service",
+        "serviceCode": "AGR-18",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Record",
+        "overview": "Explains cancelling or revoking a poultry farming competency license.",
+        "eligibility": [
+          "License holder or authorized agricultural regulator"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Order",
+          "License Reference & Clearance"
+        ]
+      },
+      {
+        "title": "Issuance of dairy and meat livestock farming Competency License Service",
+        "serviceCode": "AGR-19",
+        "processingTime": "5â€“12 Working Days",
+        "feeType": "Livestock Farming Competency License Fee",
+        "overview": "Guides applicants through competency verification and license issuance for dairy and meat livestock farming operations.",
+        "eligibility": [
+          "Dairy and meat livestock farming applicants meeting technical and husbandry criteria"
+        ],
+        "documents": [
+          "Livestock Competency License Application",
+          "Farm Husbandry, Health & Feed Plan",
+          "Qualification & Identification Documents"
+        ]
+      },
+      {
+        "title": "Renewal of dairy and meat livestock farming Competency License Service",
+        "serviceCode": "AGR-20",
+        "processingTime": "3â€“7 Working Days",
+        "feeType": "Livestock License Renewal Fee",
+        "overview": "Covers renewing a dairy and meat livestock farming competency license.",
+        "eligibility": [
+          "Licensed dairy and meat livestock farming competency holder"
+        ],
+        "documents": [
+          "Current Competency License",
+          "Herd Health & Operational Compliance Summary",
+          "Renewal Fee Receipt"
+        ]
+      },
+      {
+        "title": "Cancellation of dairy and meat livestock farming Competency License Service",
+        "serviceCode": "AGR-21",
+        "processingTime": "3â€“5 Working Days",
+        "feeType": "Administrative Record",
+        "overview": "Documents cancelling or revoking a dairy and meat livestock farming competency license.",
+        "eligibility": [
+          "License holder or authorized agricultural regulatory authority"
+        ],
+        "documents": [
+          "Cancellation Request or Regulatory Findings",
+          "License Details & Clearance"
+        ]
+      }
+    ]
+  }
+]
