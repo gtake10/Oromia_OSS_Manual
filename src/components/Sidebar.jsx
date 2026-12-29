@@ -190,15 +190,7 @@ export default function Sidebar({
               <Copy size={13} /> Copy link
             </button>
           </div>
-          <button
-            className="sidebar-next-page"
-            onClick={onNextPage}
-            disabled={active >= totalPages - 1}
-            type="button"
-          >
-            <span className="sidebar-next-label">Next <NextIcon size={14} /></span>
-            <span className="sidebar-next-title">{active >= totalPages - 1 ? "End of manual" : nextPageTitle}</span>
-          </button>
+         
           <div className="sidebar-footer-brand">
             <span>Oromia OSS Portal Standard</span>
             <b><i /> {currentCategory.label} Manual</b>

@@ -447,7 +447,7 @@ button {
   background: #d9dadd;
   overflow: auto;
   flex: 1;
-  padding: 40px 42px 48px;
+  padding: 12px 12px 24px;
 }
 
 .manual-page {
