@@ -452,28 +452,29 @@
     "step": " Select service to apply  ",
     "file": "cancellation-1.png",
     "callouts": [
-      {"num": "1", "action": "Search legal Provisions for Cancellation of Residential Land Associations Service"},
-      {"num": "1.1", "action": "Click the searched services"}
+      {"num": "1", "action": "goto sidebar and select services"},
+      {"num": "2", "action": "type legal Provisions for Cancellation of Residential Land Associations Service on search to get the services"},
+    {"num": "3", "action": "click to apply"}
     ]
   },
   {
     "step": " Apply for cancellation of Residential Land Associations   ",
     "file": "cancellation-2.png",
     "callouts": [
-      {"num": "2", "action": "Select Municipality Services you want to apply"}
+      {"num": "4", "action": "Select mesob center you want to apply"},
+      {"num": "5", "action": "click apply button to proceed to application form"}
     ]
   },
   {
-    "step": " Legal Provisions for Granting of Residential Land Associations Service",
+    "step": " selecting who is applying for cancellation of Residential Land Associations",
     "file": "cancellation application-3.png",
     "callouts": [
-      {"num": "1", "action": "Goto sidebar and select Services"},
-      {"num": "2", "action": "Search  Legal Provisions for Granting of Residential Land Associations Service  "},
-      {"num": "3", "action": "Select and click to open"}
+      {"num": "6", "action": " select who is applying for the services "},
+      {"num": "7", "action": "click continue button to proceed to application form  "}
     ]
   },
   {
-    "step": " Service Details & Required Documents",
+    "step": " Fill the form Details & Required Documents",
     "file": "cancellation app-4.png",
     "callouts": [
       {"num": "1", "action": "Legal Provisions for Granting of Residential Land Associations Service"},
