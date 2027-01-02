@@ -230,15 +230,15 @@
             "callouts": [
               {
                 "num": "1",
-                "action": "Track a request"
+                "action": "go to [Track a request]"
               },
               {
                 "num": "2",
-                "action": "Tracking ID input (OSS-2026-805329)"
+                "action": "enter Tracking ID input to follow up your application. e.g OSS-2026-805329"
               },
               {
                 "num": "3",
-                "action": "Track Status"
+                "action": "click [Track Status] button"
               }
             ]
           },
@@ -298,37 +298,37 @@
             "callouts": [
               {
                 "num": "1",
-                "action": "Payments"
+                "action": "goto sidebar and select [Payments]"
               },
               {
                 "num": "2",
-                "action": "View application"
+                "action": "goto [View application] review your application"
               },
               {
                 "num": "3",
-                "action": "Pay now"
+                "action": "click [Pay now]"
               }
             ]
           },
           {
-            "step": "Case Payment View",
+            "step": " Payment View",
             "file": "14.png",
             "callouts": [
               {
                 "num": "2.1",
-                "action": "In review"
+                "action": "Review your application detail "
               },
               {
                 "num": "2.2",
-                "action": "Timeline"
+                "action": "Review application Timeline, status and payment details"
               },
               {
                 "num": "3",
-                "action": "Pay now"
+                "action": "Click [Pay now]"
               },
               {
-                "num": "3.1",
-                "action": "Pay now"
+                "num": "3.1 second option to pay",
+                "action": "click [Pay now] button to proceed to payment methods"
               }
             ]
           },
@@ -338,7 +338,7 @@
             "callouts": [
               {
                 "num": "4",
-                "action": "Phone Number"
+                "action": "Enter your payment Phone Number"
               },
               {
                 "num": "5",
@@ -346,11 +346,11 @@
               },
               {
                 "num": "6",
-                "action": "Pay Now  ETB 1.00"
+                "action": "click [Pay Now  ETB 1.00] button to proceed to payment "
               },
               {
                 "num": "7",
-                "action": "enter your PIN of you selected payment method on your phone"
+                "action": "Enter your telebirr PIN of you selected payment method on your phone"
               },
               {
                 "num": "8",
@@ -404,7 +404,7 @@
             "callouts": [
               {
                 "num": "8",
-                "action": "Complete Task & Proceed"
+                "action": "click Complete Task & Proceed"
               }
             ]
           },
@@ -414,16 +414,16 @@
             "callouts": [
               {
                 "num": "1",
-                "action": "Licenses & certificates"
+                "action": "goto sidebar and select [Licenses & certificates]"
               },
               {
                 "num": "2",
-                "action": "Preview"
+                "action": "Preview the certificate (waraqaa ragaa qaama seerummaa)"
               }
             ]
           },
           {
-            "step": " Certificate Preview (Waraqaa Ragaa Qaamaa Seerummaa)",
+            "step": " downloadCertificate  (Waraqaa Ragaa Qaamaa Seerummaa)",
             "file": "20.png",
             "callouts": []
           }
